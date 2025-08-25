@@ -1,0 +1,127 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.logo img {
+  margin-left: 7px;
+  margin-top: 2px;
+  height: 32px;  /* ajuste conforme o tamanho desejado */
+  width: auto;   /* mantém proporção */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+/* Header vermelho */
+header {
+  background-color: #a61212;
+  padding: 10px 20px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: white;
+}
+
+/* Layout principal */
+.container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin-top: 142px;   /* desce o bloco */
+  margin-left: 210px;  /* afasta da esquerda */
+}
+
+/* Área do login */
+.login-area {
+  padding-top: 7px;
+  margin-right: 120px; /* aumenta espaço entre login e tentativas */
+}
+
+/* Campo de login menor */
+.login input {
+  margin: 6px 0;
+  height: 30px;
+  width: 168px; /* menor que o de senha */
+}
+
+/* Campo de senha maior */
+.senha input {
+  margin: 4px 0;
+  height: 30px;
+  width: 255px; /* maior, igual ao SIGA */
+}
+
+label {
+  display: inline-block;
+  width: 72px;
+  color: #3965e0;
+  font-size: 13px;
+}
+
+input {
+  padding: 5.5px;
+  border: 1px solid #d8d5d5;
+  border-radius: 2px;
+}
+
+button {
+  margin-left: 74px; /* desloca para alinhar com os inputs */
+  margin-top: 34px;
+  background: #3d5fe4;
+  color: white;
+  border: none;
+  padding: 9px 32px;
+  border-radius: 1px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button:hover {
+  background: #2d46b2;
+}
+
+.help-link {
+  margin-top: 24px;
+}
+
+.help-link a {
+  color: #0000ee;
+  padding-left: 73px;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+/* Caixa de tentativas */
+.attempts-box {
+  border: 1px solid #e0dbdb;
+  width: 81px;
+  height: 106px;
+  padding: 17px;
+  margin-top: -68px;
+  margin-left: 176px; /* joga mais pra direita */
+}
+
+.attempts-box span {
+  font-size: 53px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #3a5de4;
+  display: block;
+}
+
+.attempts-box p {
+  font-size: 11px;
+  color: #3a5de4;
+}
